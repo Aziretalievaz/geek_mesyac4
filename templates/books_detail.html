@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <title>{{ book.title }}</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="book-detail">
+    <h1>{{ book.title }}</h1>
+
+    <p><strong>Автор:</strong> {{ book.author }}</p>
+    <p><strong>Описание:</strong> {{ book.description }}</p>
+    <p><strong>Цена:</strong> {{ book.price }}</p>
+    <p><strong>Дата публикации:</strong> {{ book.published_date }}</p>
+    <p><strong>ISBN:</strong> {{ book.isbn }}</p>
+    <p><strong>Количество страниц:</strong> {{ book.pages }}</p>
+
+    {% if book.is_available %}
+        <p>Статус: В наличии</p>
+    {% else %}
+        <p>Статус: Нет в наличии</p>
+    {% endif %}
+
+    <a href="{% url 'book_list' %}">Вернуться к каталогу</a>
+    </div>
+
+</body>
+</html>
