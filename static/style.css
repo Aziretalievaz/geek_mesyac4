@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 30px;
+    color: #333;
+}
+
+h1 {
+    color: #1f4e79;
+    text-align: center;
+}
+
+h2 {
+    color: #2c6e9b;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+hr {
+    border: 1px solid #ccc;
+}
+
+.book-card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.book-card {
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.book-card a {
+    color: #1f4e79;
+    text-decoration: none;
+}
+
+.book-card a:hover {
+    color: #e67e22;
+}
+.available {
+    color: green;
+    font-weight: bold;
+}
+
+.unavailable {
+    color: red;
+    font-weight: bold;
+}
+
+.book-price {
+    color: #e67e22;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.book-detail {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.book-detail a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #1f4e79;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.book-detail a:hover {
+    background: #163653;
+}

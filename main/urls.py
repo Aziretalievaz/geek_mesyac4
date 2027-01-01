@@ -28,6 +28,10 @@ urlpatterns = [
     path('books/', book_views.favorite_books),
     path('writers/', book_views.favorite_writers),
     path('about_me/', book_views.about_me_view),
+    path('book_list/', book_views.book_list, name='book_list'),
+    path('news_list/', news_views.news_list_view),
+    path('news_list/<int:id>/', news_views.news_detail_view),
+    path('book_list/<int:book_id>/', book_views.book_detail, name='book_detail'),
 ]
 
 urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
